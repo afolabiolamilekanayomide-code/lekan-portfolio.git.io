@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Portfolio - Afolabi Olamilekan Ayomide</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .safe-bottom {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-white transition-colors duration-300">
+<!-- Main Mobile Container -->
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- Header / Navigation -->
+<header class="sticky top-0 z-50 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between">
+<div class="text-primary flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<h2 class="text-lg font-bold tracking-tight">Portfolio</h2>
+<div class="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined">share</span>
+</div>
+</header>
+<!-- Profile Hero Section -->
+<main class="flex-1">
+<div class="flex p-6 pt-2 @container">
+<div class="flex w-full flex-col gap-6 items-center">
+<div class="flex gap-5 flex-col items-center">
+<div class="relative">
+<div class="absolute inset-0 bg-primary blur-2xl opacity-20 rounded-full"></div>
+<div class="relative bg-center bg-no-repeat aspect-square bg-cover rounded-full border-4 border-primary/20 p-1 min-h-36 w-36 overflow-hidden" data-alt="Professional headshot of Afolabi Olamilekan Ayomide" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQKb3L4phgXF_nCnMbs5sBf9dj4irTFkHbXiF29pklG4Ot5GOGZqz9Z3RBEqBWwfTCXASsReBQWLdhbRVKrRL7E1FqTQ1NjfsFrUynvcqkwXyVNb5eAbrcwEYZpqGILNwXFU7nkPS2RBBw3H9erhCl898EP-DQ_PHOUCfJ6QQylI6_7hl9DcR7yJQ0AvVj_1pfRm4gQk0pzt5HWE4jU6WWE0ydW7Wo4DTAqPh4pSbk6V2xV5fEz8iUT3qOq8JGfLZODw6y1SajERjH");'>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center text-center space-y-2">
+<h1 class="text-3xl font-extrabold leading-tight tracking-tight">Afolabi Olamilekan Ayomide</h1>
+<p class="text-slate-500 dark:text-slate-400 text-base font-medium">Data Analyst • Frontend Developer • Robotics Automator</p>
+</div>
+</div>
+<!-- Quick Actions -->
+<div class="flex w-full max-w-[480px] gap-3">
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 rounded-xl h-12 px-4 bg-slate-200 dark:bg-[#1e293b] text-slate-900 dark:text-white text-sm font-bold flex-1">
+<span class="material-symbols-outlined text-lg">mail</span>
+<span class="truncate">Email Me</span>
+</button>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center gap-2 rounded-xl h-12 px-4 bg-primary text-white text-sm font-bold flex-1">
+<span class="material-symbols-outlined text-lg">call</span>
+<span class="truncate">Call Me</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Role Chips -->
+<div class="flex gap-2 p-4 pt-0 overflow-x-auto no-scrollbar pb-4">
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/15 border border-primary/20 px-4">
+<span class="material-symbols-outlined text-primary text-sm">database</span>
+<p class="text-primary text-xs font-bold uppercase tracking-wider">Data Analysis</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/15 border border-primary/20 px-4">
+<span class="material-symbols-outlined text-primary text-sm">code</span>
+<p class="text-primary text-xs font-bold uppercase tracking-wider">Frontend Dev</p>
+</div>
+<div class="flex h-10 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary/15 border border-primary/20 px-4">
+<span class="material-symbols-outlined text-primary text-sm">smart_toy</span>
+<p class="text-primary text-xs font-bold uppercase tracking-wider">Robotics</p>
+</div>
+</div>
+<!-- About Me Section -->
+<section class="px-4 py-4">
+<div class="glass-card rounded-2xl p-6 bg-white/50 dark:bg-slate-900/40">
+<h2 class="text-xl font-bold leading-tight tracking-tight mb-3">About Me</h2>
+<p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed">
+                        A versatile expert dedicated to solving complex problems through data-driven insights, modern web interfaces, and robotic automation. I bridge the gap between hardware and software to build future-ready solutions.
+                    </p>
+</div>
+</section>
+<!-- Expertise Summary -->
+<section class="px-4 py-6">
+<div class="flex items-center justify-between mb-4">
+<h2 class="text-xl font-bold tracking-tight">Core Expertise</h2>
+<span class="text-primary text-sm font-semibold">View All</span>
+</div>
+<div class="grid grid-cols-2 gap-3">
+<div class="flex flex-col gap-3 p-4 rounded-2xl bg-slate-100 dark:bg-[#1e293b]">
+<div class="size-10 rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-500">
+<span class="material-symbols-outlined">analytics</span>
+</div>
+<div>
+<p class="font-bold text-sm">Data Visualization</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Tableau, PowerBI</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 p-4 rounded-2xl bg-slate-100 dark:bg-[#1e293b]">
+<div class="size-10 rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-500">
+<span class="material-symbols-outlined">javascript</span>
+</div>
+<div>
+<p class="font-bold text-sm">React Framework</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Next.js, Tailwind</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 p-4 rounded-2xl bg-slate-100 dark:bg-[#1e293b]">
+<div class="size-10 rounded-lg bg-purple-500/10 flex items-center justify-center text-purple-500">
+<span class="material-symbols-outlined">precision_manufacturing</span>
+</div>
+<div>
+<p class="font-bold text-sm">ROS &amp; IoT</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">Automation Control</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 p-4 rounded-2xl bg-slate-100 dark:bg-[#1e293b]">
+<div class="size-10 rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-500">
+<span class="material-symbols-outlined">storage</span>
+</div>
+<div>
+<p class="font-bold text-sm">Database Admin</p>
+<p class="text-xs text-slate-500 dark:text-slate-400">SQL, MongoDB</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Projects Preview -->
+<section class="px-4 py-4 pb-12">
+<h2 class="text-xl font-bold tracking-tight mb-4">Latest Work</h2>
+<div class="rounded-2xl overflow-hidden bg-slate-100 dark:bg-[#1e293b] border border-slate-200 dark:border-white/5">
+<div class="h-40 bg-cover bg-center" data-alt="Data dashboard interface on a screen" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCy7p32GVZfxFCJT0eYbmAkwUsILCRF2ElKzASwEyx2F8gNbnZTUkM_X8kh5HEOY0VWbolY8eIv4BaD6zUOqpbYFG4C8LTMtMvwLioPG1q3uR_Xc_AOZFCJ3jRpbTIkumLWI_dlAPfffKMz_wM7CRpaUlXdx_Tb8wSNqNqz8Sl7LE94qiMTPYvB_PZ58dq06w5kaYsGKzNQZz8IXo_g9LWMHyYkUkxBKcYrMMG5EqiETTx3IN-XGVw5R6EnQAARdcbBFwfvYV-VphVv");'>
+</div>
+<div class="p-4">
+<p class="text-xs font-bold text-primary uppercase mb-1">Data Analysis</p>
+<h3 class="font-bold text-lg">Logistics Optimizer 2.0</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">Real-time tracking and predictive maintenance system for autonomous fleets.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Tab Bar (iOS Style) -->
+<nav class="fixed bottom-0 left-0 right-0 glass-card bg-white/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-slate-200 dark:border-white/10 px-6 py-3 safe-bottom">
+<div class="flex items-center justify-between max-w-lg mx-auto">
+<button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-bold">Home</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">work</span>
+<span class="text-[10px] font-bold">Projects</span>
+</button>
+<div class="relative -top-6">
+<button class="flex size-14 items-center justify-center rounded-full bg-primary text-white shadow-lg shadow-primary/40">
+<span class="material-symbols-outlined text-2xl">add</span>
+</button>
+</div>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">description</span>
+<span class="text-[10px] font-bold">Resume</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-slate-400">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-bold">Contact</span>
+</button>
+</div>
+</nav>
+</div>
+</body></html>
